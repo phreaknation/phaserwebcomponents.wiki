@@ -1,0 +1,1 @@
+Highlight strings in content.
