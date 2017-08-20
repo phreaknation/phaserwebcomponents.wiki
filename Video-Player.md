@@ -1,4 +1,4 @@
-new this.game.PhaserWebComponents.components.Media.VideoPlayer({
+    new this.game.PhaserWebComponents.components.Media.VideoPlayer({
       game: this.game,
       // attach to an HTML component. Will replace what ever selector you have
       // target: secondWindow.getContainerNode().querySelector('[data-replace="videoplayer"]'),
