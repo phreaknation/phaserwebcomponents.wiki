@@ -1,3 +1,5 @@
+A simple volume bar.
+
     new this.game.PhaserWebComponents.components.UI.VolumeBar({
       game: this.game,
       target: this._.el.controls.querySelector('[data-replace="volumebar"]'),
