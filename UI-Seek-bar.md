@@ -2,7 +2,7 @@ A generic seek bar.
 
     new this.game.PhaserWebComponents.components.UI.SeekBar({
       game: this.game,
-      target: this._.el.controls.querySelector('[data-replace="seekbar"]'),
+      target: htmlNode.querySelector('[data-replace="seekbar"]'),
       events: {
         // Seekbar seends seekupdate event when the bars position is updated by the setPosition function.
         setPosition: (name, data) => {
