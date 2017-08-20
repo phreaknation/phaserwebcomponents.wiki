@@ -1,5 +1,5 @@
     new this.game.PhaserWebComponents.components.Game.StatBar({
-      owner: this,
+      owner: PhaserObject,
       options: {
         className: 'stamina',
         center: true,
