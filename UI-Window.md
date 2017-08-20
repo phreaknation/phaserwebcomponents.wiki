@@ -1,3 +1,5 @@
+Window that has various types of display such as basic window, headerless panel and alert dialog. Also can be dragable.
+
     new this.game.PhaserWebComponents.components.UI.Window({
       game: this.game,
       options: {
