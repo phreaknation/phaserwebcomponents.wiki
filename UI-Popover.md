@@ -1,0 +1,1 @@
+Static popover that has to be triggered to be closed.
