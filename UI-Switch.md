@@ -1,3 +1,5 @@
+On and off toggle for a boolean value.
+
     new this.game.PhaserWebComponents.components.UI.Switch({
       game: this.game,
       // attach to an HTML component. Will replace what ever selector you have
