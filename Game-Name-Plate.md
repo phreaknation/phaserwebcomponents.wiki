@@ -1,3 +1,4 @@
+Shows string that can be styled.
 
     this.namePlate = this.game.add.existing(
       new this.game.PhaserWebComponents.components.Game.NamePlate({
