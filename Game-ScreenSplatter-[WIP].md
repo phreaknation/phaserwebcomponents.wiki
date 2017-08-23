@@ -1,11 +1,6 @@
 Create screen splatter effects for things such as blood or slime.
 
     // NOTE: temp example. Will formally write one up eventually.
-    // manual zone. TODO: Place zones inside of the splatter for convenience
-    let zone = {
-      x: 100,
-      y: 100,
-    };
     // empty array for the created splatters.
     let splatters = [];
     // an array of images to loop and create the splatters with
@@ -17,6 +12,7 @@ Create screen splatter effects for things such as blood or slime.
       'http://worldartsme.com/images/yellow-splatter-clipart-1.jpg',
       'http://worldartsme.com/images/paint-splat-clipart-1.jpg',
     ].forEach((url) => {
+      // Create the splatter
       let splatter = new this.game.PhaserWebComponents.components.Game.ScreenSplatter({
         game: this.game,
         options: {
@@ -32,18 +28,20 @@ Create screen splatter effects for things such as blood or slime.
             timingFunction: 'ease-out',
             iterationCount: 1,
           },
-          // Position of the platter
-          position: {
-            x: '0px',
-            y: '0px',
-          },
           // base size of the splatter
           size: {
             height:'282px',
             width: '298px',
           },
+          // Screen padding where the splat will spawn
+          zone: {
+            left: 100,
+            top: 100,
+            right: 100,
+            bottom: 100,
+          }
         }
-      });;
+      });
       // add it to the previous array
       splatters.push(splatter);
       // make Phaser aware of the splatter
@@ -59,12 +57,8 @@ Create screen splatter effects for things such as blood or slime.
       }
 
       let splatter = splatters[splatterIndex];
-      // Randomizes the position based on the zone.
-      let x = Math.max(0, Math.min(window.innerWidth - (size.width + zone.x), Math.floor(Math.random() * window.innerWidth))) + 'px';
-      let y = Math.max(0, Math.min(window.innerHeight - (size.height + zone.y), Math.floor(Math.random() * window.innerHeight))) + 'px';
-      splatter.setPosition(x, y);
 
       // restarts the splatter animation.
-      splatter.restart();
+      splatter.setRandomPosition().restart();
       splatterIndex++;
-    }, 200);
+    }, 300);
